@@ -15,10 +15,9 @@ return new class extends Migration
             $table->id();
             $table->integer('perusahaan_id')->nullable();
             $table->integer('kelompok_id');
-            $table->string('kode_akun');
+            $table->string('kode');
             $table->string('nama_akun');
             $table->enum('saldo_normal',['debit','kredit']);
-            $table->boolean('is_system')->default(false);
             $table->timestamps();
         });
     }

@@ -17,7 +17,7 @@ return new class extends Migration
             $table->integer('periode_id');
             $table->date('tanggal');
             $table->string('no_bukti');
-            $table->string('keterangan');
+            $table->string('keterangan')->nullable();
             $table->timestamps();
         });
     }

@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->integer('perusahaan_id')->nullable();
             $table->string('nama_pengguna');
+            $table->text('foto');
             $table->string('email')->unique();
             $table->string('password');
             $table->enum('role',['owner','admin']);

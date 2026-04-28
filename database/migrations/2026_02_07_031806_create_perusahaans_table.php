@@ -17,6 +17,7 @@ return new class extends Migration
             $table->date('tanggal_mulai_usaha');
             $table->string('mata_uang');
             $table->text('logo')->nullable();
+            $table->string('nama_aplikasi')->nullable();
             $table->timestamps();
         });
     }

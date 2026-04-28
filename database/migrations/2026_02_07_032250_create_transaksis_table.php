@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->integer('perusahaan_id');
             $table->integer('jurnal_id');
-            $table->enum('tipe',['pemasukan','pengeluaran','penyesuaian','manual']);
             $table->integer('created_by');
             $table->timestamps();
         });
